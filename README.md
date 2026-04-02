@@ -230,18 +230,4 @@ Ensure the `DATA_DIR` in config.py points to your processed data directory.
 - LSTM Networks: https://github.com/tensorflow/tensorflow
 - MIDI Processing: https://github.com/music-suite/music-suite
 
-## 📄 License
 
-[Add your license information here]
-
-## 👥 Contributors
-
-[Add contributor information here]
-
-## 📞 Contact
-
-For questions or issues, please open an issue on GitHub.
-
----
-
-**Last Updated**: April 2, 2026
